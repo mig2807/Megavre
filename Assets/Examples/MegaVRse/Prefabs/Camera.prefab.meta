@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1d2e16f21347ba44486853db016c3987
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234085
+  packageName: MegaVRse (URP)
+  packageVersion: 1.0
+  assetPath: Assets/MegaVRse/Prefabs/Camera.prefab
+  uploadId: 529471

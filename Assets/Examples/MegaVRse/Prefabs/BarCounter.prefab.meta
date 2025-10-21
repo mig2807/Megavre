@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5cea2193f382d0149bc28c5932459670
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234085
+  packageName: MegaVRse (URP)
+  packageVersion: 1.0
+  assetPath: Assets/MegaVRse/Prefabs/BarCounter.prefab
+  uploadId: 529471

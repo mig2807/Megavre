@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f5436cfc971532f458fc80f6be313bc4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 4890085278179872738
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234085
+  packageName: MegaVRse (URP)
+  packageVersion: 1.0
+  assetPath: Assets/MegaVRse/Source/Lights/New Lighting Settings.lighting
+  uploadId: 529471

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c46a64d7883c4ec4aaa55accf84a792e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234085
+  packageName: MegaVRse (URP)
+  packageVersion: 1.0
+  assetPath: Assets/MegaVRse/Source/Materials/MI_Microphone1.mat
+  uploadId: 529471

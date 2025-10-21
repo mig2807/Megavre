@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 55bc371ea88ca6640a17c1ecba5c1570
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234085
+  packageName: MegaVRse (URP)
+  packageVersion: 1.0
+  assetPath: Assets/MegaVRse/Prefabs/BlockGlassElevator.prefab
+  uploadId: 529471

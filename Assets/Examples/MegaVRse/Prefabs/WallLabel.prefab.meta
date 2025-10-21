@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b4dd7135b57e59646b1055ce2f23b2dd
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234085
+  packageName: MegaVRse (URP)
+  packageVersion: 1.0
+  assetPath: Assets/MegaVRse/Prefabs/WallLabel.prefab
+  uploadId: 529471

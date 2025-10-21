@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3fef54458044ec84a9fa706ce1739fba
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234085
+  packageName: MegaVRse (URP)
+  packageVersion: 1.0
+  assetPath: Assets/MegaVRse/Prefabs/Microphone.prefab
+  uploadId: 529471

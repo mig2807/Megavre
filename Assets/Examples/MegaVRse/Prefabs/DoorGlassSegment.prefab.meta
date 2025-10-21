@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ee0f6248e7e6ece498524cdeaea97afb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234085
+  packageName: MegaVRse (URP)
+  packageVersion: 1.0
+  assetPath: Assets/MegaVRse/Prefabs/DoorGlassSegment.prefab
+  uploadId: 529471

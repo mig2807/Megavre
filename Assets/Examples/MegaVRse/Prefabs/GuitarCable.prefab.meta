@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 285717fb6cc1be24c91b27cc7f71e361
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234085
+  packageName: MegaVRse (URP)
+  packageVersion: 1.0
+  assetPath: Assets/MegaVRse/Prefabs/GuitarCable.prefab
+  uploadId: 529471

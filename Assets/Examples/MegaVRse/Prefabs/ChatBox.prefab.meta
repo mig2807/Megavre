@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b2db91ffc11888d4f9593a070a9b025e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234085
+  packageName: MegaVRse (URP)
+  packageVersion: 1.0
+  assetPath: Assets/MegaVRse/Prefabs/ChatBox.prefab
+  uploadId: 529471

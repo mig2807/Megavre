@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a8a819d8c01c98c4f9c995821084222e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234085
+  packageName: MegaVRse (URP)
+  packageVersion: 1.0
+  assetPath: Assets/MegaVRse/Prefabs/SpotLamp.prefab
+  uploadId: 529471

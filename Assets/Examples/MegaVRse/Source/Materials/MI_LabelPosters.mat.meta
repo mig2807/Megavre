@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5896f23fd70eeef4bbb961c7f3d48728
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234085
+  packageName: MegaVRse (URP)
+  packageVersion: 1.0
+  assetPath: Assets/MegaVRse/Source/Materials/MI_LabelPosters.mat
+  uploadId: 529471

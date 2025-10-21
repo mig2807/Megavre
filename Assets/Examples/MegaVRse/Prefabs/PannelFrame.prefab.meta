@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: efa8a228d46238c41b912c3859cca5e4
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234085
+  packageName: MegaVRse (URP)
+  packageVersion: 1.0
+  assetPath: Assets/MegaVRse/Prefabs/PannelFrame.prefab
+  uploadId: 529471

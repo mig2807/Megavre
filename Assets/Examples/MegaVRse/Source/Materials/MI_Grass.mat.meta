@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1cd987c9c07c7d24a88c1126b7ebf523
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234085
+  packageName: MegaVRse (URP)
+  packageVersion: 1.0
+  assetPath: Assets/MegaVRse/Source/Materials/MI_Grass.mat
+  uploadId: 529471

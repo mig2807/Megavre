@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 30d6347817b25cb4fa7d3f0e8d1346fe
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234085
+  packageName: MegaVRse (URP)
+  packageVersion: 1.0
+  assetPath: Assets/MegaVRse/Prefabs/StageMonitor.prefab
+  uploadId: 529471
